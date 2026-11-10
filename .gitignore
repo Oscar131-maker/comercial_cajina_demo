@@ -1,0 +1,15 @@
+node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+*.db
+.env
+.env.*
+.venv/
+venv/
+
+# Herramientas del workspace (no parte de la app)
+.agents/
+.claude/
+skills-lock.json
+/package-lock.json
