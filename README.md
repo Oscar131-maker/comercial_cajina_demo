@@ -4,6 +4,12 @@ Sistema de ventas, rutas y despacho para distribución de consumo masivo en
 Managua. Demo con datos de muestra: rutas, pulperías, productos (sardinas,
 jugos, galletas), montos en córdobas (C$).
 
+## Capturas
+
+![Vista 1](docs/shot-1.png)
+![Vista 2](docs/shot-2.png)
+
+
 ## Stack
 
 - **Frontend**: React + Vite, Leaflet (OpenStreetMap), SheetJS (Excel .xlsx), Chart.js, Poppins.
